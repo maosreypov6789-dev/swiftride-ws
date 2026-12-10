@@ -65,7 +65,7 @@ export default function TripsPage() {
       </section>
 
       {/* Search Form */}
-      <section className="mx-auto -mt-8 max-w-6xl px-6">
+      <section className="mx-auto -mt-8 text-gray-400 max-w-6xl px-6">
         <div className="grid gap-4 rounded-xl bg-white p-6 shadow-lg md:grid-cols-4">
           <div>
             <label className="mb-2 text-black block text-sm font-medium">
